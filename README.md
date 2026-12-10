@@ -12,7 +12,6 @@
 ## GitHub projects
 
 - 🩹 **[Better X](https://github.com/caiwenshuo/Better-X)** — Browse the source for the Chrome extension and load it locally.
-- 🪄 **[MagicScript](https://github.com/caiwenshuo/MagicScript-Public)** — Manage and reuse release notes and promotional text in App Store Connect.
 
 I welcome bug reports, feature ideas, and pull requests for Better X. [Open an issue](https://github.com/caiwenshuo/Better-X/issues) · [How to contribute](https://github.com/caiwenshuo/Better-X#contributing)
 
